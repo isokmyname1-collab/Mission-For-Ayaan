@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mission: Make Sana Smile ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Segoe UI,sans-serif;
+    background:linear-gradient(135deg,#ffd6e0,#ffe8f0);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    width:100%;
+    max-width:700px;
+    border-radius:25px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+h1{
+    color:#ff4f81;
+    margin-bottom:15px;
+}
+
+p{
+    line-height:1.8;
+    margin:15px 0;
+}
+
+.btn{
+    width:100%;
+    padding:14px;
+    margin:8px 0;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    background:#ffe0ea;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.02);
+    background:#ffd0df;
+}
+
+.hidden{
+    display:none;
+}
+
+.progress{
+    background:#eee;
+    height:12px;
+    border-radius:20px;
+    margin:15px 0;
+}
+
+.progress-fill{
+    height:100%;
+    width:0%;
+    background:#ff4f81;
+    border-radius:20px;
+    transition:0.5s;
+}
+
+textarea{
+    width:100%;
+    padding:12px;
+    border-radius:12px;
+    border:1px solid #ddd;
+    margin-top:10px;
+}
+
+.big{
+    font-size:22px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+
+<!-- SCREEN 1 -->
+<div id="s1">
+<h1>🎮 Mission: Make Sana Smile</h1>
+
+<p class="big">Hello Ayaan 👨‍💻</p>
+
+<p>
+System Scan Complete...
+<br><br>
+✅ Software Engineer Found
+<br>
+✅ Hardworking Human Found
+<br>
+✅ Good Person Found
+</p>
+
+<p>
+Today's Mission:
+<br>
+❤️ Reduce Stress
+<br>
+❤️ Unlock Surprise Levels
+<br>
+❤️ Complete Sana's Challenge
+</p>
+
+<button class="btn" onclick="next('s1','s2',20)">
+Start Mission 🚀
+</button>
+</div>
+
+<!-- SCREEN 2 -->
+<div id="s2" class="hidden">
+
+<h1>Level 1 😌</h1>
+
+<div class="progress">
+<div class="progress-fill" id="bar"></div>
+</div>
+
+<p>
+When life gets stressful, what should a software engineer do?
+</p>
+
+<button class="btn" onclick="next('s2','s3',40)">
+Drink Water 💧
+</button>
+
+<button class="btn" onclick="next('s2','s3',40)">
+Take a Break ☕
+</button>
+
+<button class="btn" onclick="next('s2','s3',40)">
+Remember He's Awesome 😎
+</button>
+
+</div>
+
+<!-- SCREEN 3 -->
+<div id="s3" class="hidden">
+
+<h1>Level 2 😂</h1>
+
+<div class="progress">
+<div class="progress-fill" id="bar2"></div>
+</div>
+
+<p>
+How many browser tabs does Ayaan probably have open?
+</p>
+
+<button class="btn" onclick="next('s3','s4',60)">5</button>
+<button class="btn" onclick="next('s3','s4',60)">15</button>
+<button class="btn" onclick="next('s3','s4',60)">50+</button>
+<button class="btn" onclick="next('s3','s4',60)">Don't ask difficult questions 😭</button>
+
+</div>
+
+<!-- SCREEN 4 -->
+<div id="s4" class="hidden">
+
+<h1>Level 3 🤭</h1>
+
+<div class="progress">
+<div class="progress-fill" id="bar3"></div>
+</div>
+
+<p>
+Choose what describes Sana:
+</p>
+
+<button class="btn" onclick="next('s4','s5',80)">Kind 🌷</button>
+<button class="btn" onclick="next('s4','s5',80)">Supportive 🤍</button>
+<button class="btn" onclick="next('s4','s5',80)">Ambitious 📈</button>
+<button class="btn" onclick="next('s4','s5',80)">All of the Above 😌</button>
+
+</div>
+
+<!-- SCREEN 5 -->
+<div id="s5" class="hidden">
+
+<h1>🎁 Surprise Unlocked</h1>
+
+<div class="progress">
+<div class="progress-fill" id="bar4"></div>
+</div>
+
+<p>
+This game wasn't a test.
+</p>
+
+<p>
+It was just a small reminder that:
+</p>
+
+<p>
+✨ Someone notices your hard work.
+<br>
+✨ Someone hopes your stressful days get easier.
+<br>
+✨ Someone wants to see you succeed.
+<br>
+✨ Someone thought you deserved a smile today.
+</p>
+
+<button class="btn" onclick="next('s5','s6',100)">
+Final Challenge ❤️
+</button>
+
+</div>
+
+<!-- SCREEN 6 -->
+<div id="s6" class="hidden">
+
+<h1>🏆 Mission Complete</h1>
+
+<p>
+Before you leave...
+</p>
+
+<p>
+Answer honestly 😌
+</p>
+
+<p>
+1️⃣ Describe Sana in 3 words.
+</p>
+
+<textarea rows="2"></textarea>
+
+<p>
+2️⃣ What's your favorite thing about her?
+</p>
+
+<textarea rows="3"></textarea>
+
+<p>
+3️⃣ If Sana had a superpower, what would it be?
+</p>
+
+<textarea rows="3"></textarea>
+
+<p style="margin-top:20px;">
+🌙 May Allah bless your efforts,
+your dreams,
+and your future.
+Ameen 🤍
+</p>
+
+<p class="big">
+Mission Status: Completed ✅
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function next(current,nextScreen,progress){
+
+    document.getElementById(current).classList.add("hidden");
+    document.getElementById(nextScreen).classList.remove("hidden");
+
+    let bars=document.querySelectorAll(".progress-fill");
+
+    bars.forEach(bar=>{
+        bar.style.width=progress+"%";
+    });
+}
+
+</script>
+
+</body>
+</html>
